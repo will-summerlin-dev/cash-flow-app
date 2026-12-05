@@ -2,8 +2,8 @@
   "source": "Zillow ZORI + ZHVI",
   "sourceUrl": "https://www.zillow.com/research/data/",
   "targetYears": 5,
-  "asOf": "2026-09",
-  "generatedAt": "2026-11-05T13:57:17.703Z",
-  "zipCount": 26277,
+  "asOf": "2026-10",
+  "generatedAt": "2026-12-05T15:11:12.197Z",
+  "zipCount": 27273,
   "shardPrefixLength": 3
 }
